@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uncommon13 - Welcome</title>
+    <meta name="description" content="Welcome to Uncommon13. We deliver uncommon solutions for extraordinary results.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+        }
+
+        header {
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: #fff;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 2rem;
+            opacity: 0.9;
+            transition: opacity 0.2s;
+        }
+
+        nav a:hover {
+            opacity: 1;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 6rem 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.35rem;
+            opacity: 0.9;
+            line-height: 1.7;
+            margin-bottom: 2.5rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #fff;
+            color: #764ba2;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .feature h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature p {
+            opacity: 0.85;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            opacity: 0.8;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            nav a {
+                margin: 0 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="/" class="logo">Uncommon13</a>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to Uncommon13</h1>
+        <p>We deliver uncommon solutions for extraordinary results. Our commitment to excellence sets us apart in everything we do.</p>
+        <a href="#contact" class="cta-button">Get Started</a>
+    </section>
+
+    <section class="features" id="features">
+        <div class="feature">
+            <h3>Quality First</h3>
+            <p>We prioritize quality in every project, ensuring our customers receive the best possible experience and outcomes.</p>
+        </div>
+        <div class="feature">
+            <h3>Customer Focus</h3>
+            <p>Your success is our success. We work closely with you to understand your needs and deliver tailored solutions.</p>
+        </div>
+        <div class="feature">
+            <h3>Innovation</h3>
+            <p>Staying ahead of the curve with creative approaches and modern solutions that drive real results.</p>
+        </div>
+    </section>
+
+    <section id="about" style="padding: 4rem 2rem; text-align: center; max-width: 800px; margin: 0 auto;">
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">About Us</h2>
+        <p style="font-size: 1.1rem; line-height: 1.8; opacity: 0.9;">Uncommon13 is dedicated to providing exceptional service and innovative solutions. We believe in building lasting relationships with our customers through trust, transparency, and outstanding results.</p>
+    </section>
+
+    <section id="contact" style="padding: 4rem 2rem; text-align: center;">
+        <h2 style="font-size: 2rem; margin-bottom: 1.5rem;">Get in Touch</h2>
+        <p style="font-size: 1.1rem; opacity: 0.9;">Ready to work with us? We'd love to hear from you.</p>
+        <p style="margin-top: 1rem; opacity: 0.8;">Email: hello@uncommon13.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Uncommon13. All rights reserved.</p>
+    </footer>
+</body>
+</html>
