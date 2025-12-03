@@ -1,2 +1,5 @@
 # index.html
-i want a public url
+
+A simple static site deployed on Netlify.
+
+Public URL: https://uncommon13.netlify.app
